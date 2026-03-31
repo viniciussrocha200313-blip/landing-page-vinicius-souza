@@ -1,2 +1,2 @@
-# landing-page-vinicius-souza
+# Landing Page Vinicius Souza
 Landing page para o desenvolvedor Vinicius Souza
